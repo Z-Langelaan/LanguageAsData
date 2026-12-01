@@ -1,0 +1,192 @@
+SpeakerA	Joel	00:00:08.960	8.96	00:00:11.820	11.82	00:00:02.860	2.86	Ik weet niet eens meer op welke dag wij ↑vlogen.
+SpeakerA	Joel	00:00:14.336	14.336	00:00:14.795	14.795	00:00:00.459	0.459	[He?]
+SpeakerA	Joel	00:00:19.011	19.011	00:00:22.090	22.09	00:00:03.079	3.079	 Nee dat ik dacht dus. Nee ik vrij.. ik dacht vrijdag=
+SpeakerA	Joel	00:00:26.905	26.905	00:00:27.636	27.636	00:00:00.731	0.731	[Owhja::]
+SpeakerA	Joel	00:00:27.689	27.689	00:00:30.893	30.893	00:00:03.204	3.204	=Ja t was een perfecte twee weken. 
+SpeakerA	Joel	00:00:38.654	38.654	00:00:41.142	41.142	00:00:02.488	2.488	Ja die was wel vet. Ik vond het ook wel leuk dat we dan weer-
+SpeakerA	Joel	00:00:41.722	41.722	00:00:46.728	46.728	00:00:05.006	5.006	Dan zeg maar nadat we die gamedrive hadden gedaan dat we daar nog even weer terug mochten zeg maar. 
+SpeakerA	Joel	00:00:49.206	49.206	00:00:51.491	51.491	00:00:02.285	2.285	=Jawel, ik wilde ook net zeggen want dat was ondergronds toch?
+SpeakerA	Joel	00:00:51.544	51.544	00:00:53.598	53.598	00:00:02.054	2.054	Altans was dat nou ondergrond die (.)
+SpeakerA	Joel	00:00:53.897	53.897	00:00:55.331	55.331	00:00:01.434	1.434	Ondergronse markt ofzo
+SpeakerA	Joel	00:00:56.521	56.521	00:00:58.004	58.004	00:00:01.483	1.483	Ja maar dat was toch soort van ondergronds?
+SpeakerA	Joel	00:00:59.240	59.24	00:01:01.480	61.48	00:00:02.240	2.24	Altans ik zag geen dag - dag licht soort van
+SpeakerA	Joel	00:01:01.977	61.977	00:01:04.444	64.444	00:00:02.467	2.467	Of was het in een soort garage, ja een garage is ook ondergronds.
+SpeakerA	Joel	00:01:09.099	69.099	00:01:09.529	69.529	00:00:00.430	0.43	[Ja]
+SpeakerA	Joel	00:01:14.243	74.243	00:01:16.018	76.018	00:00:01.775	1.775	[Ja] zo'n standaard eum
+SpeakerA	Joel	00:01:16.378	76.378	00:01:19.487	79.487	00:00:03.109	3.109	dingetje inderdaad, ja nee daar ben ik nooit zo'n fan van.
+SpeakerA	Joel	00:01:23.888	83.888	00:01:28.055	88.055	00:00:04.167	4.167	Ja je kan er 10 seconde naar inderdaad zo'n beeldje kijken en dan denken ze owh ja kom maar kom maar.
+SpeakerA	Joel	00:01:32.782	92.782	00:01:33.431	93.431	00:00:00.649	0.649	Jaa
+SpeakerA	Joel	00:01:36.031	96.031	00:01:37.480	97.48	00:00:01.449	1.449	Hoe lang zijn we ook alweer in Johannesburg
+SpeakerA	Joel	00:01:38.500	98.5	00:01:40.021	100.021	00:00:01.521	1.521	↑Drie Ik dacht vijf.
+SpeakerA	Joel	00:01:45.459	105.459	00:01:45.833	105.833	00:00:00.374	0.374	( )
+SpeakerA	Joel	00:01:47.503	107.503	00:01:47.743	107.743	00:00:00.240	0.24	Nee
+SpeakerA	Joel	00:01:48.155	108.155	00:01:51.235	111.235	00:00:03.080	3.08	[Ik heb] t owhja t zou (.) ik weet het niet eens meer ((laughs))
+SpeakerA	Joel	00:01:52.226	112.226	00:01:54.274	114.274	00:00:02.048	2.048	=Ja ja dat weet ik wel, we hebben inderdaad precies een week.
+SpeakerA	Joel	00:01:54.730	114.73	00:01:55.980	115.98	00:00:01.250	1.25	Bijna ( ) ((shock))
+SpeakerA	Joel	00:01:56.780	116.78	00:01:58.820	118.82	00:00:02.040	2.04	[En] dat vliegtuig ging natuurlijk niet.
+SpeakerA	Joel	00:01:59.433	119.433	00:01:59.939	119.939	00:00:00.506	0.506	Weet je nog?
+SpeakerA	Joel	00:02:00.630	120.63	00:02:05.975	125.975	00:00:05.345	5.345	Dat we moesten rijden, dat we moetsen rijden. Owh wat vond ik dat verschrikkelijk, daar had ik echt geen zin in.
+SpeakerA	Joel	00:02:06.424	126.424	00:02:08.174	128.174	00:00:01.750	1.75	Want het busje zat ook nog eens krap.
+SpeakerA	Joel	00:02:10.759	130.759	00:02:11.780	131.78	00:00:01.021	1.021	Ik vond het in ieder geval niet leuk.
+SpeakerA	Joel	00:02:13.187	133.187	00:02:16.256	136.256	00:00:03.069	3.069	[Wat ik] wel leuk vond in Johannesburg was die eum
+SpeakerA	Joel	00:02:18.070	138.07	00:02:24.895	144.895	00:00:06.825	6.825	Dat we naar zo'n plekje toe gingen en dat ze gingen vertellen over verschillende stammen die der in Johannesburg eerst vroeger leefde zeg maar.
+SpeakerA	Joel	00:02:26.074	146.074	00:02:28.230	148.23	00:00:02.156	2.156	[Ja] dat ze het helemaal gingen vertellen en eu
+SpeakerA	Joel	00:02:30.305	150.305	00:02:31.921	151.921	00:00:01.616	1.616	Dat we larven moesten gaan eten ineens. 
+SpeakerA	Joel	00:02:32.692	152.692	00:02:34.359	154.359	00:00:01.667	1.667	Ik vond het echt vies ik heb het uitgespugd. ((laughs))
+SpeakerA	Joel	00:02:36.071	156.071	00:02:38.295	158.295	00:00:02.224	2.224	((shock)) Krokodil gegeten. 
+SpeakerA	Joel	00:02:39.800	159.8	00:02:40.770	160.77	00:00:00.970	0.97	[Ja ik ook↑]
+SpeakerA	Joel	00:02:41.280	161.28	00:02:42.177	162.177	00:00:00.897	0.897	[Ja] precies.
+SpeakerA	Joel	00:02:42.494	162.494	00:02:43.282	163.282	00:00:00.788	0.788	Taaie kip
+SpeakerA	Joel	00:02:44.902	164.902	00:02:45.182	165.182	00:00:00.280	0.28	[Ja]
+SpeakerA	Joel	00:02:46.269	166.269	00:02:48.104	168.104	00:00:01.835	1.835	Ja ja ja, ja ja ja krokodil.
+SpeakerA	Joel	00:02:53.021	173.021	00:02:56.837	176.837	00:00:03.816	3.816	Ja maar dat was voornamelijk in Madikwe hebben we veel verschillende gegeten want in 
+SpeakerA	Joel	00:02:57.816	177.816	00:03:00.922	180.922	00:00:03.106	3.106	[Johannesburg viel] het volgensmij op een gegeven moment wel mee dacht ik.
+SpeakerA	Joel	00:03:03.204	183.204	00:03:04.620	184.62	00:00:01.416	1.416	Ja dat had Suki goed gedaan.=
+SpeakerA	Joel	00:03:05.300	185.3	00:03:10.824	190.824	00:00:05.524	5.524	Ik vind dat filmpje ook gewoon nog steeds zo leuk die ze gemaakt hadden, volgensmij heb ik m echt al drie keer terug gekeken zeg maar.
+SpeakerA	Joel	00:03:11.144	191.144	00:03:13.802	193.802	00:00:02.658	2.658	Dat je ook iedereen terug ziet en ons terug ziet.
+SpeakerB	Anneke	00:00:12.320	12.32	00:00:16.300	16.3	00:00:03.980	3.98	Zaterdag, dat weet ik dan nog weer wel. Op zaterdag, want dat ja op zaterdag morgen.
+SpeakerB	Anneke	00:00:16.431	16.431	00:00:18.810	18.81	00:00:02.379	2.379	We moesten om 1 uur dr zijn ofzo, ken dat? 
+SpeakerB	Anneke	00:00:22.068	22.068	00:00:26.295	26.295	00:00:04.227	4.227	=Nee nee nee we gingen op zaterdag, dat weet ik heel zeker want we kwamen ook op zaterdag terug.
+SpeakerB	Anneke	00:00:27.310	27.31	00:00:28.940	28.94	00:00:01.630	1.63	We waren zo gestrest, weet je nog?=
+SpeakerB	Anneke	00:00:30.709	30.709	00:00:36.225	36.225	00:00:05.516	5.516	Dat. Dat klopt weer wel. Maar ja we waren.. ja.. we kwamen natuurelijk gewoon gezellig in Johannesburg.
+SpeakerB	Anneke	00:00:36.833	36.833	00:00:38.654	38.654	00:00:01.821	1.821	We hadden daar zo'n mooi hotel, altans
+SpeakerB	Anneke	00:00:46.578	46.578	00:00:49.276	49.276	00:00:02.698	2.698	[Weer terug kwamen], want toen gingen we nog even die kleine winkeltjes even- =
+SpeakerB	Anneke	00:00:50.714	50.714	00:00:50.924	50.924	00:00:00.210	0.21	[Ja]
+SpeakerB	Anneke	00:00:53.916	53.916	00:00:54.660	54.66	00:00:00.744	0.744	[Nee]
+SpeakerB	Anneke	00:00:55.431	55.431	00:00:56.511	56.511	00:00:01.080	1.08	Het was een markt ja
+SpeakerB	Anneke	00:00:58.004	58.004	00:00:59.257	59.257	00:00:01.253	1.253	Soort van ja.
+SpeakerB	Anneke	00:01:04.424	64.424	00:01:05.887	65.887	00:00:01.463	1.463	Nou: iets van een eu
+SpeakerB	Anneke	00:01:06.047	66.047	00:01:09.071	69.071	00:00:03.024	3.024	Nou ja hok, schuur, stukkie t was donker en eu.
+SpeakerB	Anneke	00:01:09.459	69.459	00:01:10.942	70.942	00:00:01.483	1.483	Nou ja donker met verlichting wel.
+SpeakerB	Anneke	00:01:10.942	70.942	00:01:11.683	71.683	00:00:00.741	0.741	.hhh
+SpeakerB	Anneke	00:01:11.788	71.788	00:01:14.433	74.433	00:00:02.645	2.645	Die mensen liepen achter je aan als je  wat gezien hebt kwamen ze meteen
+SpeakerB	Anneke	00:01:17.230	77.23	00:01:17.952	77.952	00:00:00.722	0.722	[Nee dat kon niet.]
+SpeakerB	Anneke	00:01:19.679	79.679	00:01:23.037	83.037	00:00:03.358	3.358	Kon niet eens fatsoenlijk even kijken of ze dachten al dat je het wilde hebben
+SpeakerB	Anneke	00:01:23.057	83.057	00:01:23.908	83.908	00:00:00.851	0.851	Nou ja hebben, kopen
+SpeakerB	Anneke	00:01:26.360	86.36	00:01:26.985	86.985	00:00:00.625	0.625	[Mhm]
+SpeakerB	Anneke	00:01:28.020	88.02	00:01:29.321	89.321	00:00:01.301	1.301	Ja maar dat was wel heel leuk.
+SpeakerB	Anneke	00:01:29.336	89.336	00:01:31.908	91.908	00:00:02.572	2.572	En toen gingen we natuurlijk naar Madikwe, dat was leuk.
+SpeakerB	Anneke	00:01:33.371	93.371	00:01:35.591	95.591	00:00:02.220	2.22	[Drie] dagen in Johannesburg met alles van euu-
+SpeakerB	Anneke	00:01:37.365	97.365	00:01:38.350	98.35	00:00:00.985	0.985	[Drie] dagen toen.
+SpeakerB	Anneke	00:01:40.101	100.101	00:01:43.396	103.396	00:00:03.295	3.295	Ja maar in het begin drie en toen gingen we 7 dagen naar Madikwe.
+SpeakerB	Anneke	00:01:43.456	103.456	00:01:45.173	105.173	00:00:01.717	1.717	En toen weer drie dagen (.) terug.
+SpeakerB	Anneke	00:01:46.720	106.72	00:01:47.450	107.45	00:00:00.730	0.73	Zeg ik dat goed?
+SpeakerB	Anneke	00:01:47.830	107.83	00:01:48.330	108.33	00:00:00.500	0.5	Volgen mij wel
+SpeakerB	Anneke	00:01:50.293	110.293	00:01:52.315	112.315	00:00:02.022	2.022	[Nou we gingen] 7 dagen op safari=
+SpeakerB	Anneke	00:01:54.304	114.304	00:01:57.360	117.36	00:00:03.056	3.056	Ja we gingen 14 nee 13 dagen dat klopt wel.
+SpeakerB	Anneke	00:01:58.881	118.881	00:01:59.393	119.393	00:00:00.512	0.512	↑Ook nog
+SpeakerB	Anneke	00:01:59.929	119.929	00:02:00.210	120.21	00:00:00.281	0.281	Ja
+SpeakerB	Anneke	00:02:00.675	120.675	00:02:01.495	121.495	00:00:00.820	0.82	[Met het busje]
+SpeakerB	Anneke	00:02:06.744	126.744	00:02:07.794	127.794	00:00:01.050	1.05	[Nou dat was wel leuk.]
+SpeakerB	Anneke	00:02:08.380	128.38	00:02:10.213	130.213	00:00:01.833	1.833	Ja (.) nou dat viel toch wel mee?
+SpeakerB	Anneke	00:02:11.731	131.731	00:02:13.597	133.597	00:00:01.866	1.866	Nou t was wel een end rijden, dat wel.
+SpeakerB	Anneke	00:02:23.450	143.45	00:02:24.430	144.43	00:00:00.980	0.98	[Owhja daar ja]
+SpeakerB	Anneke	00:02:24.855	144.855	00:02:26.693	146.693	00:00:01.838	1.838	Dat ze gingen dansen enzo
+SpeakerB	Anneke	00:02:27.120	147.12	00:02:30.319	150.319	00:00:03.199	3.199	[Met die muziek] ((high pitched singing)) dat.
+SpeakerB	Anneke	00:02:32.000	152.0	00:02:32.668	152.668	00:00:00.668	0.668	[Ja] dat.
+SpeakerB	Anneke	00:02:33.831	153.831	00:02:36.711	156.711	00:00:02.880	2.88	[En toen] hebben we daar ook nog gelunched en toen hadden we 
+SpeakerB	Anneke	00:02:37.441	157.441	00:02:41.770	161.77	00:00:04.329	4.329	[Krokodillen] vlees ja ik heb dat gegeten het was lekker.  Het was net kip alleen ja
+SpeakerB	Anneke	00:02:43.172	163.172	00:02:46.262	166.262	00:00:03.090	3.09	Ze hadden een beter sausje erbij kunnen geven dan hadden we het niet geproeft.
+SpeakerB	Anneke	00:02:47.714	167.714	00:02:52.962	172.962	00:00:05.248	5.248	[Nee] dat was wel bijzonder vond ik zelf, maar we hebben het wel gedaan en we hebben heel veel vlees soorten gegeten-
+SpeakerB	Anneke	00:02:55.081	175.081	00:02:55.891	175.891	00:00:00.810	0.81	[Dat ja]
+SpeakerB	Anneke	00:02:57.342	177.342	00:02:58.652	178.652	00:00:01.310	1.31	Nee dat was weer niet leuk.
+SpeakerB	Anneke	00:03:00.715	180.715	00:03:03.174	183.174	00:00:02.459	2.459	[Nee] dat was oke, het eten was prima daar.
+SpeakerB	Anneke	00:03:04.770	184.77	00:03:05.120	185.12	00:00:00.350	0.35	=Ja
+SpeakerB	Anneke	00:03:13.164	193.164	00:03:13.474	193.474	00:00:00.310	0.31	[Ja]
+SpeakerB	Anneke	00:03:14.285	194.285	00:03:15.981	195.981	00:00:01.696	1.696	Madikwe ja dat was echt leuk
+DialogueAct_S1	Joel	00:00:08.960	8.96	00:00:11.820	11.82	00:00:02.860	2.86	STATEMENT
+DialogueAct_S1	Joel	00:00:14.336	14.336	00:00:14.795	14.795	00:00:00.459	0.459	OTHER
+DialogueAct_S1	Joel	00:00:19.011	19.011	00:00:22.090	22.09	00:00:03.079	3.079	CLARIFICATION
+DialogueAct_S1	Joel	00:00:26.905	26.905	00:00:27.636	27.636	00:00:00.731	0.731	ACKNOWLEDGEMENT
+DialogueAct_S1	Joel	00:00:27.689	27.689	00:00:30.893	30.893	00:00:03.204	3.204	STATEMENT
+DialogueAct_S1	Joel	00:00:38.654	38.654	00:00:41.142	41.142	00:00:02.488	2.488	STATEMENT
+DialogueAct_S1	Joel	00:00:41.722	41.722	00:00:46.728	46.728	00:00:05.006	5.006	STATEMENT
+DialogueAct_S1	Joel	00:00:49.206	49.206	00:00:51.491	51.491	00:00:02.285	2.285	STATEMENT
+DialogueAct_S1	Joel	00:00:51.544	51.544	00:00:53.598	53.598	00:00:02.054	2.054	CLARIFICATION
+DialogueAct_S1	Joel	00:00:53.897	53.897	00:00:55.331	55.331	00:00:01.434	1.434	STATEMENT
+DialogueAct_S1	Joel	00:00:56.521	56.521	00:00:58.004	58.004	00:00:01.483	1.483	QUESTION
+DialogueAct_S1	Joel	00:00:59.240	59.24	00:01:01.480	61.48	00:00:02.240	2.24	CLARIFICATION
+DialogueAct_S1	Joel	00:01:01.977	61.977	00:01:04.444	64.444	00:00:02.467	2.467	CLARIFICATION
+DialogueAct_S1	Joel	00:01:09.099	69.099	00:01:09.529	69.529	00:00:00.430	0.43	ACKNOWLEDGEMENT
+DialogueAct_S1	Joel	00:01:14.243	74.243	00:01:16.018	76.018	00:00:01.775	1.775	ACKNOWLEDGEMENT
+DialogueAct_S1	Joel	00:01:16.378	76.378	00:01:19.487	79.487	00:00:03.109	3.109	STATEMENT
+DialogueAct_S1	Joel	00:01:23.888	83.888	00:01:28.055	88.055	00:00:04.167	4.167	ACKNOWLEDGEMENT
+DialogueAct_S1	Joel	00:01:32.782	92.782	00:01:33.431	93.431	00:00:00.649	0.649	ACKNOWLEDGEMENT
+DialogueAct_S1	Joel	00:01:36.031	96.031	00:01:37.480	97.48	00:00:01.449	1.449	QUESTION
+DialogueAct_S1	Joel	00:01:38.500	98.5	00:01:40.021	100.021	00:00:01.521	1.521	EXPRESSIVE
+DialogueAct_S1	Joel	00:01:45.459	105.459	00:01:45.833	105.833	00:00:00.374	0.374	OTHER
+DialogueAct_S1	Joel	00:01:47.503	107.503	00:01:47.743	107.743	00:00:00.240	0.24	ANWER
+DialogueAct_S1	Joel	00:01:48.155	108.155	00:01:51.235	111.235	00:00:03.080	3.08	ACKNOWLEDGEMENT
+DialogueAct_S1	Joel	00:01:52.226	112.226	00:01:54.274	114.274	00:00:02.048	2.048	ACKNOWLEDGEMENT
+DialogueAct_S1	Joel	00:01:54.730	114.73	00:01:55.980	115.98	00:00:01.250	1.25	EXPRESSIVE
+DialogueAct_S1	Joel	00:01:56.780	116.78	00:01:58.820	118.82	00:00:02.040	2.04	STATEMENT
+DialogueAct_S1	Joel	00:01:59.433	119.433	00:01:59.939	119.939	00:00:00.506	0.506	QUESTION
+DialogueAct_S1	Joel	00:02:00.630	120.63	00:02:05.975	125.975	00:00:05.345	5.345	STATEMENT
+DialogueAct_S1	Joel	00:02:06.424	126.424	00:02:08.174	128.174	00:00:01.750	1.75	STATEMETN
+DialogueAct_S1	Joel	00:02:10.759	130.759	00:02:11.780	131.78	00:00:01.021	1.021	STATEMENT
+DialogueAct_S1	Joel	00:02:13.187	133.187	00:02:16.256	136.256	00:00:03.069	3.069	STATEMENT
+DialogueAct_S1	Joel	00:02:18.070	138.07	00:02:24.895	144.895	00:00:06.825	6.825	STATEMENT
+DialogueAct_S1	Joel	00:02:26.074	146.074	00:02:28.230	148.23	00:00:02.156	2.156	STATEMENT
+DialogueAct_S1	Joel	00:02:30.305	150.305	00:02:31.921	151.921	00:00:01.616	1.616	STATEMENT
+DialogueAct_S1	Joel	00:02:32.692	152.692	00:02:34.359	154.359	00:00:01.667	1.667	STATEMENT
+DialogueAct_S1	Joel	00:02:36.071	156.071	00:02:38.295	158.295	00:00:02.224	2.224	EXPRESSIVE
+DialogueAct_S1	Joel	00:02:39.800	159.8	00:02:40.770	160.77	00:00:00.970	0.97	ACKNOWLEDGEMENT
+DialogueAct_S1	Joel	00:02:41.280	161.28	00:02:42.177	162.177	00:00:00.897	0.897	ACKNOWLEDGEMENT
+DialogueAct_S1	Joel	00:02:42.494	162.494	00:02:43.282	163.282	00:00:00.788	0.788	STATEMENT
+DialogueAct_S1	Joel	00:02:44.902	164.902	00:02:45.182	165.182	00:00:00.280	0.28	ACKNOWLEDGEMENT
+DialogueAct_S1	Joel	00:02:46.269	166.269	00:02:48.104	168.104	00:00:01.835	1.835	EXPRESSIVE
+DialogueAct_S1	Joel	00:02:53.021	173.021	00:02:56.837	176.837	00:00:03.816	3.816	STATEMENT
+DialogueAct_S1	Joel	00:02:57.816	177.816	00:03:00.922	180.922	00:00:03.106	3.106	STATEMENT
+DialogueAct_S1	Joel	00:03:03.204	183.204	00:03:04.620	184.62	00:00:01.416	1.416	STATEMENT
+DialogueAct_S1	Joel	00:03:05.300	185.3	00:03:10.824	190.824	00:00:05.524	5.524	STATEMENT
+DialogueAct_S1	Joel	00:03:11.144	191.144	00:03:13.802	193.802	00:00:02.658	2.658	STATEMENT
+DialogueAct_S2	Anneke	00:00:12.320	12.32	00:00:16.300	16.3	00:00:03.980	3.98	ANSWER
+DialogueAct_S2	Anneke	00:00:16.431	16.431	00:00:18.810	18.81	00:00:02.379	2.379	STATEMENT
+DialogueAct_S2	Anneke	00:00:22.068	22.068	00:00:26.295	26.295	00:00:04.227	4.227	STATEMENT
+DialogueAct_S2	Anneke	00:00:27.310	27.31	00:00:28.940	28.94	00:00:01.630	1.63	STATEMENT
+DialogueAct_S2	Anneke	00:00:30.709	30.709	00:00:36.225	36.225	00:00:05.516	5.516	ACKNOWLEDGEMENT
+DialogueAct_S2	Anneke	00:00:36.833	36.833	00:00:38.654	38.654	00:00:01.821	1.821	STATEMENT
+DialogueAct_S2	Anneke	00:00:46.578	46.578	00:00:49.276	49.276	00:00:02.698	2.698	STATEMENT
+DialogueAct_S2	Anneke	00:00:50.714	50.714	00:00:50.924	50.924	00:00:00.210	0.21	ACKNOWLEDGEMENT
+DialogueAct_S2	Anneke	00:00:53.916	53.916	00:00:54.660	54.66	00:00:00.744	0.744	ACKNOWLEDGEMENT
+DialogueAct_S2	Anneke	00:00:55.431	55.431	00:00:56.511	56.511	00:00:01.080	1.08	ACKNOWLEDGEMENT
+DialogueAct_S2	Anneke	00:00:58.004	58.004	00:00:59.257	59.257	00:00:01.253	1.253	ANSWER
+DialogueAct_S2	Anneke	00:01:04.424	64.424	00:01:05.887	65.887	00:00:01.463	1.463	STATEMENT
+DialogueAct_S2	Anneke	00:01:06.047	66.047	00:01:09.071	69.071	00:00:03.024	3.024	CLARIFICATION
+DialogueAct_S2	Anneke	00:01:09.459	69.459	00:01:10.942	70.942	00:00:01.483	1.483	STATEMENT
+DialogueAct_S2	Anneke	00:01:10.942	70.942	00:01:11.683	71.683	00:00:00.741	0.741	OTHER
+DialogueAct_S2	Anneke	00:01:11.788	71.788	00:01:14.433	74.433	00:00:02.645	2.645	STATEMENT
+DialogueAct_S2	Anneke	00:01:17.230	77.23	00:01:17.952	77.952	00:00:00.722	0.722	STATEMENT
+DialogueAct_S2	Anneke	00:01:19.679	79.679	00:01:23.037	83.037	00:00:03.358	3.358	STATEMENT
+DialogueAct_S2	Anneke	00:01:23.057	83.057	00:01:23.908	83.908	00:00:00.851	0.851	CLARIFICATION
+DialogueAct_S2	Anneke	00:01:26.360	86.36	00:01:26.985	86.985	00:00:00.625	0.625	OTHER
+DialogueAct_S2	Anneke	00:01:28.020	88.02	00:01:29.321	89.321	00:00:01.301	1.301	STATEMENT
+DialogueAct_S2	Anneke	00:01:29.336	89.336	00:01:31.908	91.908	00:00:02.572	2.572	STATEMENT
+DialogueAct_S2	Anneke	00:01:33.371	93.371	00:01:35.591	95.591	00:00:02.220	2.22	STATEMENT
+DialogueAct_S2	Anneke	00:01:37.365	97.365	00:01:38.350	98.35	00:00:00.985	0.985	ANWER
+DialogueAct_S2	Anneke	00:01:40.101	100.101	00:01:43.396	103.396	00:00:03.295	3.295	ANSWER
+DialogueAct_S2	Anneke	00:01:43.456	103.456	00:01:45.173	105.173	00:00:01.717	1.717	ANSWER
+DialogueAct_S2	Anneke	00:01:46.720	106.72	00:01:47.450	107.45	00:00:00.730	0.73	QUESTION
+DialogueAct_S2	Anneke	00:01:47.830	107.83	00:01:48.330	108.33	00:00:00.500	0.5	ANWER
+DialogueAct_S2	Anneke	00:01:50.293	110.293	00:01:52.315	112.315	00:00:02.022	2.022	CLARIFICATION
+DialogueAct_S2	Anneke	00:01:54.304	114.304	00:01:57.360	117.36	00:00:03.056	3.056	STATEMENT
+DialogueAct_S2	Anneke	00:01:58.881	118.881	00:01:59.393	119.393	00:00:00.512	0.512	ACKNOWLEDGEMENT
+DialogueAct_S2	Anneke	00:01:59.929	119.929	00:02:00.210	120.21	00:00:00.281	0.281	ANWER
+DialogueAct_S2	Anneke	00:02:00.675	120.675	00:02:01.495	121.495	00:00:00.820	0.82	STATEMENT
+DialogueAct_S2	Anneke	00:02:06.744	126.744	00:02:07.794	127.794	00:00:01.050	1.05	STATEMENT
+DialogueAct_S2	Anneke	00:02:08.380	128.38	00:02:10.213	130.213	00:00:01.833	1.833	STATEMENT
+DialogueAct_S2	Anneke	00:02:11.731	131.731	00:02:13.597	133.597	00:00:01.866	1.866	STATEMENT
+DialogueAct_S2	Anneke	00:02:23.450	143.45	00:02:24.430	144.43	00:00:00.980	0.98	ACKNOWLEDGEMENT
+DialogueAct_S2	Anneke	00:02:24.855	144.855	00:02:26.693	146.693	00:00:01.838	1.838	STATEMENT
+DialogueAct_S2	Anneke	00:02:27.120	147.12	00:02:30.319	150.319	00:00:03.199	3.199	EXPRESSIVE
+DialogueAct_S2	Anneke	00:02:32.000	152.0	00:02:32.668	152.668	00:00:00.668	0.668	ACKNOWLEDGEMENT
+DialogueAct_S2	Anneke	00:02:33.831	153.831	00:02:36.711	156.711	00:00:02.880	2.88	STATEMENT
+DialogueAct_S2	Anneke	00:02:37.441	157.441	00:02:41.770	161.77	00:00:04.329	4.329	STATEMENT
+DialogueAct_S2	Anneke	00:02:43.172	163.172	00:02:46.262	166.262	00:00:03.090	3.09	STATEMENT
+DialogueAct_S2	Anneke	00:02:47.714	167.714	00:02:52.962	172.962	00:00:05.248	5.248	STATEMENT
+DialogueAct_S2	Anneke	00:02:55.081	175.081	00:02:55.891	175.891	00:00:00.810	0.81	ACKNOWLEDGEMENT
+DialogueAct_S2	Anneke	00:02:57.342	177.342	00:02:58.652	178.652	00:00:01.310	1.31	ACKNOWLEDGEMENT
+DialogueAct_S2	Anneke	00:03:00.715	180.715	00:03:03.174	183.174	00:00:02.459	2.459	STATEMENT
+DialogueAct_S2	Anneke	00:03:04.770	184.77	00:03:05.120	185.12	00:00:00.350	0.35	ACKNOWLEDGEMENT
+DialogueAct_S2	Anneke	00:03:13.164	193.164	00:03:13.474	193.474	00:00:00.310	0.31	ACKNOWLEDGEMENT
+DialogueAct_S2	Anneke	00:03:14.285	194.285	00:03:15.981	195.981	00:00:01.696	1.696	STATEMENT

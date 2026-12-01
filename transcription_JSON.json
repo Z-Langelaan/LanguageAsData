@@ -1,0 +1,1576 @@
+{
+  "contains": [
+    {
+      "total": 46,
+      "generator": "ELAN Multimedia Annotator 7.1",
+      "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#collection1",
+      "label": "SpeakerA",
+      "type": "AnnotationCollection",
+      "@context": "http://www.w3.org/ns/ldp.jsonld",
+      "first": {
+        "startIndex": "0",
+        "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#collection1-page1",
+        "type": "AnnotationPage",
+        "items": [
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a11",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ik weet niet eens meer op welke dag wij ↑vlogen."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=8.960,11.820",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a12",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[He?]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=14.336,14.795",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a15",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": " Nee dat ik dacht dus. Nee ik vrij.. ik dacht vrijdag="
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=19.011,22.090",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a17",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Owhja::]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=26.905,27.636",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a18",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "=Ja t was een perfecte twee weken. "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=27.689,30.893",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a21",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ja die was wel vet. Ik vond het ook wel leuk dat we dan weer-"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=38.654,41.142",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a22",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Dan zeg maar nadat we die gamedrive hadden gedaan dat we daar nog even weer terug mochten zeg maar. "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=41.722,46.728",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a24",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "=Jawel, ik wilde ook net zeggen want dat was ondergronds toch?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=49.206,51.491",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a25",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Altans was dat nou ondergrond die (.)"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=51.544,53.598",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a27",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ondergronse markt ofzo"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=53.897,55.331",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a30",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ja maar dat was toch soort van ondergronds?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=56.521,58.004",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a31",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Altans ik zag geen dag - dag licht soort van"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=59.240,61.480",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a33",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Of was het in een soort garage, ja een garage is ook ondergronds."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=61.977,64.444",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a36",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Ja]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=69.099,69.529",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a38",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Ja] zo'n standaard eum"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=74.243,76.018",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a39",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "dingetje inderdaad, ja nee daar ben ik nooit zo'n fan van."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=76.378,79.487",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a44",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ja je kan er 10 seconde naar inderdaad zo'n beeldje kijken en dan denken ze owh ja kom maar kom maar."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=83.888,88.055",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a46",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Jaa"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=92.782,93.431",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a49",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Hoe lang zijn we ook alweer in Johannesburg"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=96.031,97.480",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a51",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "↑Drie Ik dacht vijf."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=98.500,100.021",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a53",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "( )"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=105.459,105.833",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a54",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Nee"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=107.503,107.743",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a59",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Ik heb] t owhja t zou (.) ik weet het niet eens meer ((laughs))"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=108.155,111.235",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a60",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "=Ja ja dat weet ik wel, we hebben inderdaad precies een week."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=112.226,114.274",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a103",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Bijna ( ) ((shock))"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=114.730,115.980",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a62",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[En] dat vliegtuig ging natuurlijk niet."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=116.780,118.820",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a63",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Weet je nog?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=119.433,119.939",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a66",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Dat we moesten rijden, dat we moetsen rijden. Owh wat vond ik dat verschrikkelijk, daar had ik echt geen zin in."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=120.630,125.975",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a68",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Want het busje zat ook nog eens krap."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=126.424,128.174",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a71",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ik vond het in ieder geval niet leuk."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=130.759,131.780",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a73",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Wat ik] wel leuk vond in Johannesburg was die eum"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=133.187,136.256",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a74",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Dat we naar zo'n plekje toe gingen en dat ze gingen vertellen over verschillende stammen die der in Johannesburg eerst vroeger leefde zeg maar."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=138.070,144.895",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a76",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Ja] dat ze het helemaal gingen vertellen en eu"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=146.074,148.230",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a78",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Dat we larven moesten gaan eten ineens. "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=150.305,151.921",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a80",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ik vond het echt vies ik heb het uitgespugd. ((laughs))"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=152.692,154.359",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a82",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "((shock)) Krokodil gegeten. "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=156.071,158.295",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a84",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Ja ik ook↑]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=159.800,160.770",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a85",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Ja] precies."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=161.280,162.177",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a87",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Taaie kip"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=162.494,163.282",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a105",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Ja]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=164.902,165.182",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a89",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ja ja ja, ja ja ja krokodil."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=166.269,168.104",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a90",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ja maar dat was voornamelijk in Madikwe hebben we veel verschillende gegeten want in "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=173.021,176.837",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a92",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Johannesburg viel] het volgensmij op een gegeven moment wel mee dacht ik."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=177.816,180.922",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a94",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ja dat had Suki goed gedaan.="
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=183.204,184.620",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a97",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ik vind dat filmpje ook gewoon nog steeds zo leuk die ze gemaakt hadden, volgensmij heb ik m echt al drie keer terug gekeken zeg maar."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=185.300,190.824",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a98",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Dat je ook iedereen terug ziet en ons terug ziet."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=191.144,193.802",
+              "type": "Video"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "creator": "Zoe",
+      "total": 50,
+      "generator": "ELAN Multimedia Annotator 7.1",
+      "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#collection2",
+      "label": "SpeakerB",
+      "type": "AnnotationCollection",
+      "@context": "http://www.w3.org/ns/ldp.jsonld",
+      "first": {
+        "startIndex": "0",
+        "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#collection2-page1",
+        "type": "AnnotationPage",
+        "items": [
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a13",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Zaterdag, dat weet ik dan nog weer wel. Op zaterdag, want dat ja op zaterdag morgen."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=12.320,16.300",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a14",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "We moesten om 1 uur dr zijn ofzo, ken dat? "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=16.431,18.810",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a16",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "=Nee nee nee we gingen op zaterdag, dat weet ik heel zeker want we kwamen ook op zaterdag terug."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=22.068,26.295",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a100",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "We waren zo gestrest, weet je nog?="
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=27.310,28.940",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a19",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Dat. Dat klopt weer wel. Maar ja we waren.. ja.. we kwamen natuurelijk gewoon gezellig in Johannesburg."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=30.709,36.225",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a20",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "We hadden daar zo'n mooi hotel, altans"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=36.833,38.654",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a23",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Weer terug kwamen], want toen gingen we nog even die kleine winkeltjes even- ="
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=46.578,49.276",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a26",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Ja]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=50.714,50.924",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a28",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Nee]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=53.916,54.660",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a29",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Het was een markt ja"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=55.431,56.511",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a32",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Soort van ja."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=58.004,59.257",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a34",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Nou: iets van een eu"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=64.424,65.887",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a35",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Nou ja hok, schuur, stukkie t was donker en eu."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=66.047,69.071",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a37",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Nou ja donker met verlichting wel."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=69.459,70.942",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a40",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": ".hhh"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=70.942,71.683",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a41",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Die mensen liepen achter je aan als je  wat gezien hebt kwamen ze meteen"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=71.788,74.433",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a101",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Nee dat kon niet.]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=77.230,77.952",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a42",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Kon niet eens fatsoenlijk even kijken of ze dachten al dat je het wilde hebben"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=79.679,83.037",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a43",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Nou ja hebben, kopen"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=83.057,83.908",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a102",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Mhm]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=86.360,86.985",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a45",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ja maar dat was wel heel leuk."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=88.020,89.321",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a47",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "En toen gingen we natuurlijk naar Madikwe, dat was leuk."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=89.336,91.908",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a48",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Drie] dagen in Johannesburg met alles van euu-"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=93.371,95.591",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a50",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Drie] dagen toen."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=97.365,98.350",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a52",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ja maar in het begin drie en toen gingen we 7 dagen naar Madikwe."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=100.101,103.396",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a55",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "En toen weer drie dagen (.) terug."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=103.456,105.173",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a56",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Zeg ik dat goed?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=106.720,107.450",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a57",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Volgen mij wel"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=107.830,108.330",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a58",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Nou we gingen] 7 dagen op safari="
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=110.293,112.315",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a61",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ja we gingen 14 nee 13 dagen dat klopt wel."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=114.304,117.360",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a64",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "↑Ook nog"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=118.881,119.393",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a65",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ja"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=119.929,120.210",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a67",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Met het busje]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=120.675,121.495",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a69",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Nou dat was wel leuk.]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=126.744,127.794",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a70",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ja (.) nou dat viel toch wel mee?"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=128.380,130.213",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a72",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Nou t was wel een end rijden, dat wel."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=131.731,133.597",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a104",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Owhja daar ja]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=143.450,144.430",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a75",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Dat ze gingen dansen enzo"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=144.855,146.693",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a77",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Met die muziek] ((high pitched singing)) dat."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=147.120,150.319",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a79",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Ja] dat."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=152.000,152.668",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a83",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[En toen] hebben we daar ook nog gelunched en toen hadden we "
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=153.831,156.711",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a86",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Krokodillen] vlees ja ik heb dat gegeten het was lekker.  Het was net kip alleen ja"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=157.441,161.770",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a88",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Ze hadden een beter sausje erbij kunnen geven dan hadden we het niet geproeft."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=163.172,166.262",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a91",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Nee] dat was wel bijzonder vond ik zelf, maar we hebben het wel gedaan en we hebben heel veel vlees soorten gegeten-"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=167.714,172.962",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a106",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Dat ja]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=175.081,175.891",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a93",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Nee dat was weer niet leuk."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=177.342,178.652",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a95",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Nee] dat was oke, het eten was prima daar."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=180.715,183.174",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a96",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "=Ja"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=184.770,185.120",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a107",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "[Ja]"
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=193.164,193.474",
+              "type": "Video"
+            }
+          },
+          {
+            "id": "urn:nl-mpi-tools-elan-eaf:77afc7b2-4099-4fc3-9d27-85bf7192a0f2#a99",
+            "type": "Annotation",
+            "body": {
+              "purpose": "transcribing",
+              "format": "text/plain",
+              "type": "TextualBody",
+              "value": "Madikwe ja dat was echt leuk."
+            },
+            "@context": "http://www.w3.org/ns/anno.jsonld",
+            "target": {
+              "format": "video/mp4",
+              "id": "file:///C:/Users/zoela/Downloads/recording_LaD.mp4#t=194.285,195.981",
+              "type": "Video"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "type": "Container",
+  "@context": [
+    "http://www.w3.org/ns/anno.jsonld",
+    "http://www.w3.org/ns/ldp.jsonld"
+  ]
+}
