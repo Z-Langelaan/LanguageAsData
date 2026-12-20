@@ -44,6 +44,8 @@ This folder contains the final squib materials, focusing on a new annotation sch
 **Contents:**
 * **Squib_Part1.ipynb**
   * Final computational analysis, including agreement analysis, confusion matrices, per-label F1-scores, and speaker-based distributions.
+* **metadata.md**
+   * File with all the correct metadata of the project
 
 
 All analyses are reproducible using the provided notebooks and data files.
