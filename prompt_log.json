@@ -1,0 +1,71 @@
+[
+  {
+    "iteration": "iter1_names_only",
+    "temperature": 0.7,
+    "defs": false,
+    "fewshot": false,
+    "outputs": [
+      {
+        "utterance": "Ik weet niet eens meer op welke dag wij vlogen.",
+        "raw": "{\"label\": \"STATEMENT\"}",
+        "label": "STATEMENT"
+      },
+      {
+        "utterance": "Weet je nog?",
+        "raw": "{\"label\": \"QUESTION\"}",
+        "label": "QUESTION"
+      },
+      {
+        "utterance": "Ja precies.",
+        "raw": "{\"label\": \"ACKNOWLEDGEMENT\"}",
+        "label": "ACKNOWLEDGEMENT"
+      }
+    ]
+  },
+  {
+    "iteration": "iter2_definitions",
+    "temperature": 0.4,
+    "defs": true,
+    "fewshot": false,
+    "outputs": [
+      {
+        "utterance": "Ik weet niet eens meer op welke dag wij vlogen.",
+        "raw": "{\"label\": \"STATEMENT\"}",
+        "label": "STATEMENT"
+      },
+      {
+        "utterance": "Weet je nog?",
+        "raw": "{\"label\": \"QUESTION\"}",
+        "label": "QUESTION"
+      },
+      {
+        "utterance": "Ja precies.",
+        "raw": "{\"label\": \"ACKNOWLEDGEMENT\"}",
+        "label": "ACKNOWLEDGEMENT"
+      }
+    ]
+  },
+  {
+    "iteration": "iter3_fewshot",
+    "temperature": 0.2,
+    "defs": true,
+    "fewshot": true,
+    "outputs": [
+      {
+        "utterance": "Ik weet niet eens meer op welke dag wij vlogen.",
+        "raw": "{\"label\": \"STATEMENT\"}",
+        "label": "STATEMENT"
+      },
+      {
+        "utterance": "Weet je nog?",
+        "raw": "{\"label\": \"QUESTION\"}",
+        "label": "QUESTION"
+      },
+      {
+        "utterance": "Ja precies.",
+        "raw": "{\"label\": \"STATEMENT\"}",
+        "label": "STATEMENT"
+      }
+    ]
+  }
+]

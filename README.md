@@ -11,14 +11,14 @@ This folder contains the materials for Assignment 1, focusing on corpus preparat
 **Contents:**
 * **ELAN files**
   * Initial transcription and dialogue-act annotation of the 3-minute audio.
-* **Metadata file**
-  * Speaker information and corpus metadata.
+* **Assignment file**
+  * LaD_A1.pdf contains the questions from assignment 1.
 * **A1_notebook.ipynb**
   * Jupyter notebook containing the first exploratory analysis of the corpus (e.g., word counts, frequency analysis, speaker comparison).
 * **Data/**
   * Full audio recording
   * 3-minute audio used for analysis
-  * Transcription in 3 different exports
+  * Transcription in 3 different exports (eaf, html, json and txt)
 
 ### Folder A2 – Inter-Annotator Agreement & LLM Annotation
 
@@ -31,6 +31,8 @@ This folder contains materials for Assignment 2, which extends the annotation wo
   * Quantitative analysis of human annotations, including Cohen's κ and Holle & Rein's modified κ.
 * **A2_part3_LLM.ipynb**
   * Implementation of LLM-based dialogue act annotation and prompt engineering experiments.
+* **Assignment file**
+  * LaD_A2.pdf contains the questions from assignment 2.
 * **data/**
   * RoosA2_Part1.txt file with utterances labelled using the provided schema.
   * RoosA2_Part2.txt file with utterances labelled using the newly implemented schema.
@@ -46,6 +48,11 @@ This folder contains the final squib materials, focusing on a new annotation sch
   * Final computational analysis, including agreement analysis, confusion matrices, per-label F1-scores, and speaker-based distributions.
 * **metadata.md**
    * File with all the correct metadata of the project
+* **Assignment file**
+  * LaD_Final_Squib.pdf contains the final version.
+* **Results**
+  * gold_aligned.csv
+  * confusion_matrix_humna.csv
 
 
 All analyses are reproducible using the provided notebooks and data files.
